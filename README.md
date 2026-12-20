@@ -411,6 +411,7 @@ AI PM is the fastest-growing specialization in product management. The role sits
 | **NotebookLM** | Research and synthesis from your sources |
 | **Gamma** | AI presentations and documents |
 | **Granola** | AI meeting notes |
+| **[ReMynd](https://remyndai.com)** | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support |
 | **Amplitude / Mixpanel** | Product analytics with AI features |
 
 ---
