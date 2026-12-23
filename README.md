@@ -235,6 +235,7 @@ MCP is becoming the standard for connecting AI tools to external services. OpenA
 - [AI Agents for PMs: Practical Guide](https://www.news.aakashg.com/p/ai-agents-pms) — The practical guide to building and using AI agents
 - [The Ultimate Guide to Context Engineering for PMs](https://www.news.aakashg.com/p/context-engineering) — How to give agents the right information
 - [RAG vs. Fine-tuning vs. Prompt Engineering](https://www.news.aakashg.com/p/rag-vs-fine-tuning-vs-prompt-engineering) — Choosing the right optimization approach
+- [Visual AI & Product Notes](https://github.com/Surenkh/visual-ai-product-notes) - Open CC BY 4.0 visual cheat sheets covering MCP vs. API, Skills vs. MCP vs. RAG vs. Memory, CoALA agent memory, and Spec-Driven Development.
 
 ---
 
