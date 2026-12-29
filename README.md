@@ -412,6 +412,7 @@ AI PM is the fastest-growing specialization in product management. The role sits
 | **Gamma** | AI presentations and documents |
 | **Granola** | AI meeting notes |
 | **Amplitude / Mixpanel** | Product analytics with AI features |
+| [**PM AI Index**](https://tools.effectiveprojectmanager.org) | Free directory of AI tools for project managers, organized by task |
 
 ---
 
